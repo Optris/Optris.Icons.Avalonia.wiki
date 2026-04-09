@@ -14,10 +14,11 @@ Install the core package and at least one icon provider via NuGet:
 ```bash
 dotnet add package Optris.Icons.Avalonia
 dotnet add package Optris.Icons.Avalonia.FontAwesome
+dotnet add package Optris.Icons.Avalonia.FontAwesome7
 dotnet add package Optris.Icons.Avalonia.MaterialDesign
 ```
 
-You only need the icon packs you plan to use. Most projects use Font Awesome, Material Design, or both.
+You only need the icon packs you plan to use. Font Awesome 6 and 7 can be used side-by-side.
 
 ## Register icon providers
 
@@ -26,10 +27,12 @@ Register the icon providers **before** building the Avalonia app, typically in `
 ```csharp
 using Optris.Icons.Avalonia;
 using Optris.Icons.Avalonia.FontAwesome;
+using Optris.Icons.Avalonia.FontAwesome7;
 using Optris.Icons.Avalonia.MaterialDesign;
 
 IconProvider.Current
     .Register<FontAwesomeIconProvider>()
+    .Register<FontAwesome7IconProvider>()
     .Register<MaterialDesignIconProvider>();
 ```
 

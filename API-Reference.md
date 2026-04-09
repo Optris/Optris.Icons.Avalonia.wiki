@@ -138,6 +138,14 @@ Wraps an SVG path string. Implicitly converts to `string`.
   - `FontAwesomeIconProvider()` -- uses the built-in Free icon set
   - `FontAwesomeIconProvider(IFontAwesomeUtf8JsonStreamProvider)` -- uses a custom icon source
 
+### FontAwesome7IconProvider
+
+- **Package:** `Optris.Icons.Avalonia.FontAwesome7`
+- **Prefix:** `fa7`
+- **Constructors:**
+  - `FontAwesome7IconProvider()` -- uses the built-in Free icon set
+  - `FontAwesome7IconProvider(IFontAwesome7Utf8JsonStreamProvider)` -- uses a custom icon source
+
 ### MaterialDesignIconProvider
 
 - **Package:** `Optris.Icons.Avalonia.MaterialDesign`

@@ -22,9 +22,9 @@
 
 ### Prefix conflict on registration
 
-**Cause:** Two providers have prefixes where one is a prefix of the other (e.g. `"fa"` and `"fab"`).
+**Cause:** Two providers have identical prefixes.
 
-**Fix:** Each provider must have a prefix that doesn't conflict with existing providers. Choose a distinct prefix for your custom provider.
+**Fix:** Each provider must have a unique prefix. Built-in providers use `fa` (Font Awesome 6), `fa7` (Font Awesome 7), and `mdi` (Material Design). Choose a different prefix for your custom provider.
 
 ## Display issues
 
