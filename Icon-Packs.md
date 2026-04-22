@@ -38,7 +38,7 @@ Browse the full icon catalog at [fontawesome.com/search?o=r&m=free](https://font
 
 Only **Font Awesome Free** icons are included. Attempting to use a Pro-only icon will throw a `KeyNotFoundException` with a message about unsupported pro icons.
 
-To use Font Awesome Pro icons, implement `IFontAwesomeUtf8JsonStreamProvider` to supply your own icon JSON data. See [Custom Providers](Custom-Providers) for details.
+To use Font Awesome Pro icons, register the provider with your own Pro `icons.json`. See [Using Font Awesome Pro](Using-Font-Awesome-Pro) for the step-by-step recipe.
 
 ### Legacy name support
 
@@ -80,7 +80,7 @@ Browse the full icon catalog at [fontawesome.com/search?o=r&m=free](https://font
 
 Only **Font Awesome Free** icons are included. Attempting to use a Pro-only icon will throw a `KeyNotFoundException` with a message about unsupported pro icons.
 
-To use Font Awesome Pro icons, implement `IFontAwesome7Utf8JsonStreamProvider` to supply your own icon JSON data. See [Custom Providers](Custom-Providers) for details.
+To use Font Awesome Pro icons, register the provider with your own Pro `icons.json`. See [Using Font Awesome Pro](Using-Font-Awesome-Pro) for the step-by-step recipe.
 
 ### Using FA 6 and FA 7 side-by-side
 

@@ -95,7 +95,9 @@ IconProvider.Current.Register(provider);
 
 ## Advanced: custom Font Awesome icon sets
 
-To use Font Awesome Pro or a custom subset, implement `IFontAwesomeUtf8JsonStreamProvider`:
+For **Font Awesome Pro** or a custom subset, the library provides ready-made factories (`FromFile`, `FromEmbeddedResource`, `FromAvaloniaResource`, `FromStream`) — see [Using Font Awesome Pro](Using-Font-Awesome-Pro) for the recipe.
+
+If none of those fit your scenario (e.g. you need to decrypt the JSON on read), implement `IFontAwesomeUtf8JsonStreamProvider` directly:
 
 ```csharp
 using System.IO;
@@ -124,3 +126,4 @@ The JSON format must match Font Awesome's `icons.json` structure.
 
 - [API Reference](API-Reference) -- full type reference
 - [Icon Packs](Icon-Packs) -- built-in icon providers
+- [Using Font Awesome Pro](Using-Font-Awesome-Pro) -- register a Pro `icons.json`

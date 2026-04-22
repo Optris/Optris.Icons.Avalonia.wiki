@@ -9,6 +9,7 @@ Welcome to the documentation for [Optris.Icons.Avalonia](https://github.com/Optr
 | [Getting Started](Getting-Started) | Installation, setup, and your first icon |
 | [Usage Guide](Usage-Guide) | Controls, attached properties, animations, styling, data binding |
 | [Icon Packs](Icon-Packs) | Font Awesome & Material Design reference, browse available icons |
+| [Using Font Awesome Pro](Using-Font-Awesome-Pro) | Register a Pro or Pro+ `icons.json` at runtime |
 | [Custom Providers](Custom-Providers) | Implement your own icon source |
 | [API Reference](API-Reference) | Classes, interfaces, and model types |
 | [Troubleshooting](Troubleshooting) | Common errors, display issues, migration guide |
