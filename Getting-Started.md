@@ -4,7 +4,7 @@ This guide walks you through adding icons to an Avalonia application using Optri
 
 ## Prerequisites
 
-- .NET 8, 9, or 10
+- .NET 8 or later
 - An [Avalonia](https://avaloniaui.net/) 12 project
 
 ## Installation
