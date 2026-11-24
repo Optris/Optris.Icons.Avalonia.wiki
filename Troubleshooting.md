@@ -42,6 +42,14 @@
 <i:Icon Value="fa-solid fa-check" FontSize="24" />
 ```
 
+### Parts of an icon are cut off
+
+Some icons, mostly in Font Awesome 7, are drawn larger than their box on purpose (see [Icons that are larger than their box](Usage-Guide#icons-that-are-larger-than-their-box)).
+
+- Versions up to 12.1.0 clipped every icon to its box, which cut these parts off, for example the label of `fa7-solid fa7-file-pdf`. Update to a later version.
+- In later versions a parent that clips its content can still cut them off. Give the icon a margin of about an eighth of its `FontSize`, or remove `ClipToBounds="True"` from the parent.
+- Menu items of the Fluent theme clip their icon to a small box. Icons that are larger than their box stay cut off there.
+
 ### Icon color not changing
 
 - On the `Icon` control, use `Foreground`.

@@ -20,6 +20,20 @@ Icon size is controlled by `FontSize` (inherited from `TemplatedControl`):
 
 If not set, `FontSize` is inherited from the parent control.
 
+### Icons that are larger than their box
+
+`FontSize` sets the size of the icon's box, which is the icon's viewBox. Some icons are drawn larger than this box on purpose. Many Font Awesome 7 icons do this, for example `gear`, `lock` and the label of `file-pdf`, usually by up to an eighth of the icon size per side.
+
+The `Icon` control and `IconImage` draw these parts outside the box, the same way Font Awesome's own `overflow: visible` does. Every icon keeps the same scale and position, so icons line up with each other.
+
+What to keep in mind:
+
+- A parent that clips its content cuts these parts off again. When an icon sits at the edge of a control with `ClipToBounds="True"`, give the icon a margin, or the parent some padding, of about an eighth of the `FontSize`.
+- Menu items of the Fluent theme show their icon in a small clipping box, so the parts outside the box are cut off there.
+- To clip a single icon to its own bounds, set `ClipToBounds="True"` on the `Icon`.
+
+Versions up to 12.1.0 clipped every icon to its box.
+
 ### Color
 
 Use the `Foreground` property:
